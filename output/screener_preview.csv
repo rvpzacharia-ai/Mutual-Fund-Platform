@@ -1,0 +1,48 @@
+company_id,company_name,broad_sector,sub_sector,year,return_on_equity_pct,debt_to_equity,net_profit_margin_pct,return_on_assets_pct,roce_pct,composite_quality_score
+BEL,Bharat Electronics Ltd,Industrials,Defence Electronics,Mar 2024,4744.0476,0.5119,19.6615,2475.1553,4504.7244,8.0998
+HAL,Hindustan Aeronautics Ltd,Industrials,Defence & Aerospace,Mar 2024,3816.5829,0.6181,24.9992,1687.7778,3617.3913,8.4371
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,Airlines,Mar 2024,892.5683,0.0186,11.8527,668.3306,5643.4549,8.4877
+NESTLEIND,Nestle India Ltd,Consumer Staples,Food Products,Mar 2024,117.7545,0.1033,16.1228,37.3753,162.0624,7.6704
+LT,Larsen & Toubro Ltd,Industrials,Engineering & Construction,Mar 2024,77.6651,0.1035,7.0312,56.4442,152.619,5.4406
+BRITANNIA,Britannia Industries Ltd,Consumer Staples,Food Products,Mar 2024,54.1487,0.524,12.7259,23.5229,56.2438,7.5676
+TCS,Tata Consultancy Services Ltd,Information Technology,IT Services,Mar 2024,50.9443,0.0886,19.1367,31.6893,68.7849,7.797
+LICI,Life Insurance Corporation of India,Financials,Life Insurance,Mar 2024,49.4471,0.0,4.8366,0.7697,57.5344,6.1734
+ADANIPOWER,Adani Power Ltd,Energy,Power & Utilities,Mar 2024,48.2767,0.8023,41.3676,22.638,36.1505,7.8385
+COALINDIA,Coal India Ltd,Materials,Mining & Metals,Mar 2024,45.1698,0.0788,26.2563,15.8029,105.7511,7.552
+TRENT,Trent Ltd,Consumer Discretionary,Retail,Mar 2024,36.3078,0.4309,11.9354,20.6227,50.8504,5.9625
+BPCL,Bharat Petroleum Corporation Ltd,Energy,Oil & Gas Refining,Mar 2024,35.5113,0.7219,5.9942,13.2691,36.1764,6.4476
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,Travel & Tourism,Mar 2024,34.3963,0.0186,26.0187,18.24,47.7812,7.3804
+ABB,Abbott India Ltd,Industrials,Capital Goods,Mar 2024,32.4682,0.0224,20.5334,23.1273,44.9762,8.3345
+INFY,Infosys Ltd,Information Technology,IT Services,Mar 2024,29.788,0.0949,17.0808,19.2972,42.639,6.6134
+ASIANPAINT,"Asian Paints
+Indian Multi-National Paint and Coating Manufacturing Company",Materials,Paints & Coatings,Mar 2024,29.6775,0.1321,15.6585,18.588,39.6472,6.6615
+ITC,"ITC Ltd
+",Consumer Staples,Diversified FMCG,Mar 2024,27.8511,0.0041,29.282,22.6159,38.8143,7.3676
+BAJAJ-AUTO,Bajaj Auto Ltd,Consumer Discretionary,Two Wheelers,Mar 2024,26.6142,0.066,17.1785,19.5913,33.8958,6.3258
+TORNTPHARM,Torrent Pharmaceuticals Ltd,Healthcare,Pharmaceuticals,Mar 2024,24.154,0.5866,15.4362,11.4168,32.3037,7.4409
+IOC,"Indian Oil Corporation
+",Energy,Oil & Gas Refining,Mar 2024,23.5316,0.7231,5.5595,8.9419,25.6403,6.199
+HCLTECH,HCL Technologies Ltd,Information Technology,IT Services,Mar 2024,23.0139,0.0844,14.2931,15.8677,34.7104,6.6279
+LTIM,LTIMindtree Ltd,Information Technology,IT Services,Mar 2024,22.9044,0.1035,12.9093,16.6461,32.0929,6.2667
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,Two Wheelers,Mar 2024,22.1723,0.0232,24.1957,17.3091,31.6833,6.7884
+HEROMOTOCO,"Hero MotoCorp Ltd
+",Consumer Discretionary,Two Wheelers,Mar 2024,21.1424,0.0342,9.9024,14.3081,177.9186,6.0268
+PIDILITIND,Pidilite Industries Ltd,Materials,Specialty Chemicals,Mar 2024,20.7803,0.0454,14.1081,14.4667,31.528,6.6637
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,Auto Ancillaries,Mar 2024,20.6399,0.0032,14.8861,14.3475,30.2487,5.4015
+HINDUNILVR,"Hindustan Unilever Ltd
+",Consumer Staples,FMCG,Mar 2024,20.075,0.029,16.6117,13.0999,89.6759,6.7687
+DRREDDY,Dr Reddys Laboratories Ltd,Healthcare,Pharmaceuticals,Mar 2024,19.7423,0.0709,19.9136,14.3837,29.224,6.1646
+ATGL,Adani Total Gas Ltd,Energy,Gas Distribution,Mar 2024,18.6592,0.4349,14.9274,10.1335,22.6981,6.2359
+DABUR,Dabur India Ltd,Consumer Staples,Personal Products,Mar 2024,18.356,0.1384,14.6001,11.9807,25.6611,6.0238
+SIEMENS,Siemens Ltd,Industrials,Capital Goods,Sep 2024,17.6988,0.0182,12.2212,10.7435,25.7675,5.1714
+HAVELLS,Havells India Ltd,Industrials,Consumer Electricals,Mar 2024,17.0673,0.0407,6.837,10.2228,27.4839,5.8439
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,Oil & Gas Exploration,Mar 2024,16.9404,0.4544,9.6553,8.045,23.624,6.3246
+MARUTI,Maruti Suzuki India Ltd,Consumer Discretionary,Automobiles,Mar 2024,15.7504,0.0014,9.5081,11.6978,26.6737,5.6369
+ICICIGI,ICICI Lombard General Insurance Company Ltd,Financials,General Insurance,Mar 2024,15.7231,0.0029,9.3669,3.0312,146.4297,5.6346
+CIPLA,"Cipla Ltd
+",Healthcare,Pharmaceuticals,Mar 2024,15.5546,0.0209,16.117,12.7686,71.5459,5.8648
+ADANIPORTS,"Adani Ports & Special Economic Zone Ltd
+",Industrials,Infrastructure,Mar 2024,15.3549,0.9373,30.3396,6.9266,15.9025,7.0716
+ADANIPORTS,"Adani Ports & Special Economic Zone Ltd
+",Industrials,Infrastructure,Mar 2024,15.3549,0.9373,30.3396,6.9266,15.9025,7.0716
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,Healthcare,Pharmaceuticals,Mar 2024,15.0942,0.0514,19.8157,11.2651,20.7392,6.4844

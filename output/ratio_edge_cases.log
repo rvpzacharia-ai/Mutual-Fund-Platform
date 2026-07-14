@@ -1,0 +1,100 @@
+2026-07-14 19:44:43 | INFO | ========================================================================
+2026-07-14 19:44:43 | INFO | Sprint 2 — Ratio Edge Case Log
+2026-07-14 19:44:43 | INFO | ========================================================================
+2026-07-14 19:44:43 | INFO | 
+2026-07-14 19:44:43 | INFO | --- ROCE Cross-Check (threshold: diff > 5.0 ppt) ---
+2026-07-14 19:44:43 | WARNING | ROCE | ADANIGREEN (Adani Green Energy Ltd) | year=Mar 2024 | computed=11.49% | source=96.50% | diff=85.01 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | AMBUJACEM (Ambuja Cements Ltd) | year=Mar 2024 | computed=18.51% | source=12.80% | diff=5.71 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | BAJAJFINSV (Bajaj Finserv Ltd) | year=Mar 2024 | computed=11.71% | source=21.14% | diff=9.43 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | BAJFINANCE (Bajaj Finance Ltd) | year=Mar 2024 | computed=4.36% | source=11.90% | diff=7.54 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | BEL (Bharat Electronics Ltd) | year=Mar 2024 | computed=4504.72% | source=34.60% | diff=4470.12 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | BHARTIARTL (Bharti Airtel Ltd) | year=Mar 2024 | computed=25.10% | source=13.10% | diff=12.00 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | BOSCHLTD (Bosch Ltd) | year=Mar 2024 | computed=30.25% | source=20.60% | diff=9.65 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | BRITANNIA (Britannia Industries Ltd) | year=Mar 2024 | computed=56.24% | source=48.90% | diff=7.34 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | CHOLAFIN (Cholamandalam Investment & Finance Company Ltd) | year=Mar 2024 | computed=3.51% | source=10.40% | diff=6.89 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | CIPLA (Cipla Ltd
+) | year=Mar 2024 | computed=71.55% | source=22.80% | diff=48.75 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | COALINDIA (Coal India Ltd) | year=Mar 2024 | computed=105.75% | source=63.60% | diff=42.15 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | GODREJCP (Godrej Consumer Products Ltd) | year=Mar 2024 | computed=4.73% | source=26.49% | diff=21.76 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | HAL (Hindustan Aeronautics Ltd) | year=Mar 2024 | computed=3617.39% | source=38.90% | diff=3578.49 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | HCLTECH (HCL Technologies Ltd) | year=Mar 2024 | computed=34.71% | source=29.60% | diff=5.11 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | HDFCLIFE (HDFC Life Insurance Company Ltd) | year=Mar 2024 | computed=646.47% | source=6.61% | diff=639.86 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | HEROMOTOCO (Hero MotoCorp Ltd
+) | year=Mar 2024 | computed=177.92% | source=29.10% | diff=148.82 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | HINDALCO (Hindalco Industries Ltd) | year=Mar 2024 | computed=118.21% | source=11.30% | diff=106.91 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | HINDUNILVR (Hindustan Unilever Ltd
+) | year=Mar 2024 | computed=89.68% | source=27.20% | diff=62.48 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | ICICIGI (ICICI Lombard General Insurance Company Ltd) | year=Mar 2024 | computed=146.43% | source=22.50% | diff=123.93 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | ICICIPRULI (ICICI Prudential Life Insurance Company Ltd) | year=Mar 2024 | computed=754.89% | source=8.75% | diff=746.14 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | INDIGO (Interglobe Aviation Ltd) | year=Mar 2024 | computed=5643.45% | source=24.50% | diff=5618.95 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | IRCTC (Indian Railway Catering & Tourism Corporation Ltd) | year=Mar 2024 | computed=47.78% | source=53.80% | diff=6.02 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | LICI (Life Insurance Corporation of India) | year=Mar 2024 | computed=57.53% | source=63.79% | diff=6.26 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | LT (Larsen & Toubro Ltd) | year=Mar 2024 | computed=152.62% | source=17.18% | diff=135.44 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | M&M (Mahindra & Mahindra Ltd
+) | year=Mar 2024 | computed=16.12% | source=26.98% | diff=10.86 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | MOTHERSON (Samvardhana Motherson International Ltd) | year=Mar 2024 | computed=20.54% | source=13.70% | diff=6.84 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | NESTLEIND (Nestle India Ltd) | year=Mar 2024 | computed=162.06% | source=185.43% | diff=23.37 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROCE | PFC (Power Finance Corporation Ltd) | year=Mar 2024 | computed=3.49% | source=9.96% | diff=6.47 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | POWERGRID (Power Grid Corporation of India Ltd) | year=Mar 2024 | computed=19.17% | source=13.20% | diff=5.97 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | SHREECEM (Shree Cement Ltd) | year=Mar 2024 | computed=22.88% | source=14.80% | diff=8.08 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | SHRIRAMFIN (Shriram Finance Ltd
+) | year=Mar 2024 | computed=4.32% | source=11.30% | diff=6.98 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | TATAMOTORS (Tata Motors Ltd) | year=Mar 2024 | computed=33.93% | source=20.10% | diff=13.83 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | TATAPOWER (Tata Power Company Ltd
+) | year=Mar 2024 | computed=16.45% | source=11.10% | diff=5.35 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | TECHM (Tech Mahindra Ltd) | year=Mar 2024 | computed=18.60% | source=11.90% | diff=6.70 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | TORNTPHARM (Torrent Pharmaceuticals Ltd) | year=Mar 2024 | computed=32.30% | source=23.20% | diff=9.10 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROCE | TRENT (Trent Ltd) | year=Mar 2024 | computed=50.85% | source=23.80% | diff=27.05 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | INFO | 
+2026-07-14 19:44:43 | INFO | --- ROE Cross-Check (threshold: diff > 5.0 ppt) ---
+2026-07-14 19:44:43 | INFO | NOTE: Use ratio engine value for analytics, source value for display only.
+2026-07-14 19:44:43 | WARNING | ROE  | ADANIENT (Adani Enterprises Ltd) | year=Mar 2024 | computed=8.53% | source=13.64% | diff=5.11 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | ADANIPOWER (Adani Power Ltd) | year=Mar 2024 | computed=48.28% | source=57.10% | diff=8.82 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | BAJAJFINSV (Bajaj Finserv Ltd) | year=Mar 2024 | computed=25.85% | source=11.72% | diff=14.13 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | BEL (Bharat Electronics Ltd) | year=Mar 2024 | computed=4744.05% | source=26.30% | diff=4717.75 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROE  | BPCL (Bharat Petroleum Corporation Ltd) | year=Mar 2024 | computed=35.51% | source=41.90% | diff=6.39 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | COALINDIA (Coal India Ltd) | year=Mar 2024 | computed=45.17% | source=52.00% | diff=6.83 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | GODREJCP (Godrej Consumer Products Ltd) | year=Mar 2024 | computed=-4.45% | source=6.77% | diff=11.22 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | HAL (Hindustan Aeronautics Ltd) | year=Mar 2024 | computed=3816.58% | source=28.90% | diff=3787.68 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROE  | IRCTC (Indian Railway Catering & Tourism Corporation Ltd) | year=Mar 2024 | computed=34.40% | source=40.40% | diff=6.00 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | LICI (Life Insurance Corporation of India) | year=Mar 2024 | computed=49.45% | source=63.61% | diff=14.16 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | LT (Larsen & Toubro Ltd) | year=Mar 2024 | computed=77.67% | source=10.49% | diff=67.18 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROE  | NESTLEIND (Nestle India Ltd) | year=Mar 2024 | computed=117.75% | source=135.61% | diff=17.86 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | PFC (Power Finance Corporation Ltd) | year=Mar 2024 | computed=26.16% | source=19.49% | diff=6.67 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | PNB (Punjab National Bank) | year=Mar 2024 | computed=61.32% | source=8.70% | diff=52.62 ppt | category=formula_discrepancy
+2026-07-14 19:44:43 | WARNING | ROE  | TATAMOTORS (Tata Motors Ltd) | year=Mar 2024 | computed=37.46% | source=49.40% | diff=11.94 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | TATASTEEL (Tata Steel Ltd
+) | year=Mar 2024 | computed=-5.33% | source=6.55% | diff=11.88 ppt | category=version_difference
+2026-07-14 19:44:43 | WARNING | ROE  | TCS (Tata Consultancy Services Ltd) | year=Mar 2024 | computed=50.94% | source=0.52% | diff=50.42 ppt | category=data_source_issue
+2026-07-14 19:44:43 | WARNING | ROE  | TRENT (Trent Ltd) | year=Mar 2024 | computed=36.31% | source=27.20% | diff=9.11 ppt | category=version_difference
+2026-07-14 19:44:43 | INFO | 
+2026-07-14 19:44:43 | INFO | --- Financials Sector Carve-Out Notes ---
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | AXISBANK (Axis Bank Ltd) | sub_sector=Private Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | BAJAJFINSV (Bajaj Finserv Ltd) | sub_sector=Diversified Financials | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | BAJAJHLDNG (Bajaj Holdings & Investment Ltd) | sub_sector=Holding Companies | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | BAJFINANCE (Bajaj Finance Ltd) | sub_sector=Consumer Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | BANKBARODA (Bank of Baroda) | sub_sector=Public Sector Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | CANBK (Canara Bank) | sub_sector=Public Sector Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | CHOLAFIN (Cholamandalam Investment & Finance Company Ltd) | sub_sector=Consumer Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | HDFCBANK (HDFC Bank Ltd) | sub_sector=Private Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | HDFCLIFE (HDFC Life Insurance Company Ltd) | sub_sector=Life Insurance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | ICICIBANK (ICICI Bank Ltd) | sub_sector=Private Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | ICICIGI (ICICI Lombard General Insurance Company Ltd) | sub_sector=General Insurance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | ICICIPRULI (ICICI Prudential Life Insurance Company Ltd) | sub_sector=Life Insurance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | INDUSINDBK (IndusInd Bank Ltd) | sub_sector=Private Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | IRFC (Indian Railway Finance Corporation Ltd) | sub_sector=Speciality Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | JIOFIN (Jio Financial Services Ltd) | sub_sector=Diversified Financials | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | KOTAKBANK (Kotak Mahindra Bank Ltd
+) | sub_sector=Private Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | LICI (Life Insurance Corporation of India) | sub_sector=Life Insurance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | PFC (Power Finance Corporation Ltd) | sub_sector=Speciality Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | PNB (Punjab National Bank) | sub_sector=Public Sector Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | RECLTD (REC Ltd) | sub_sector=Speciality Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | SBILIFE (SBI Life Insurance Company Ltd) | sub_sector=Life Insurance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | SBIN (State Bank of India) | sub_sector=Public Sector Banks | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | BANK_CARVEOUT | SHRIRAMFIN (Shriram Finance Ltd
+) | sub_sector=Consumer Finance | high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)
+2026-07-14 19:44:43 | INFO | 
+2026-07-14 19:44:43 | INFO | ========================================================================
+2026-07-14 19:44:43 | INFO | Total anomalies logged: 54
+2026-07-14 19:44:43 | INFO | Log written to: C:\Users\rifav\Desktop\nifty100_project\output\ratio_edge_cases.log

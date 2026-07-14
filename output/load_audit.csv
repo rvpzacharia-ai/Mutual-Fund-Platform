@@ -1,0 +1,13 @@
+table,rows_loaded,status
+companies,0,Execution failed
+sectors,0,Execution failed
+peer_groups,0,Execution failed
+analysis,0,Execution failed
+balancesheet,0,Execution failed
+cashflow,0,Execution failed
+profitandloss,0,Execution failed
+financial_ratios,0,Execution failed
+market_cap,0,Execution failed
+documents,0,Execution failed
+prosandcons,0,Execution failed
+stock_prices,0,Execution failed
