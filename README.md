@@ -133,4 +133,3 @@ nifty100_project/
 
 ---
 
-*Built with ❤️ for Financial Analytics.*
