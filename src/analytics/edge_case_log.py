@@ -14,15 +14,13 @@ Anomaly categories
 
 import logging
 import math
-import os
 import sqlite3
 from pathlib import Path
 from typing import Optional
 
-
 LOG_PATH = Path("output/ratio_edge_cases.log")
-ROCE_THRESHOLD = 5.0   # % — log if diff > 5 ppt
-ROE_THRESHOLD = 5.0    # % — log if diff > 5 ppt
+ROCE_THRESHOLD = 5.0  # % — log if diff > 5 ppt
+ROE_THRESHOLD = 5.0  # % — log if diff > 5 ppt
 
 
 def _setup_logger() -> logging.Logger:
@@ -33,8 +31,9 @@ def _setup_logger() -> logging.Logger:
     lg.handlers.clear()
     fh = logging.FileHandler(str(LOG_PATH), mode="w", encoding="utf-8")
     fh.setFormatter(
-        logging.Formatter("%(asctime)s | %(levelname)s | %(message)s",
-                          datefmt="%Y-%m-%d %H:%M:%S")
+        logging.Formatter(
+            "%(asctime)s | %(levelname)s | %(message)s", datefmt="%Y-%m-%d %H:%M:%S"
+        )
     )
     lg.addHandler(fh)
     # Also log to console
@@ -67,7 +66,7 @@ def _categorise_anomaly(
     """
     # Known anomalous source values
     known_bad = {
-        ("TCS", "roe"): "data_source_issue",   # source shows 0.52 (likely %)
+        ("TCS", "roe"): "data_source_issue",  # source shows 0.52 (likely %)
     }
     key = (company_id.upper(), metric.lower())
     if key in known_bad:
@@ -141,13 +140,21 @@ def run_edge_case_checks(db_path: str = "db/nifty100.db") -> int:
             lg.warning(
                 "ROCE | %s (%s) | year=%s | computed=%.2f%% | source=%.2f%% | "
                 "diff=%.2f ppt | category=%s",
-                cid, row["company_name"], row["year"], cmp, src, diff, category,
+                cid,
+                row["company_name"],
+                row["year"],
+                cmp,
+                src,
+                diff,
+                category,
             )
 
     # ── ROE cross-check ──────────────────────────────────────────────────────
     lg.info("")
     lg.info("--- ROE Cross-Check (threshold: diff > %.1f ppt) ---", ROE_THRESHOLD)
-    lg.info("NOTE: Use ratio engine value for analytics, source value for display only.")
+    lg.info(
+        "NOTE: Use ratio engine value for analytics, source value for display only."
+    )
 
     cur.execute("""
         SELECT
@@ -182,7 +189,13 @@ def run_edge_case_checks(db_path: str = "db/nifty100.db") -> int:
             lg.warning(
                 "ROE  | %s (%s) | year=%s | computed=%.2f%% | source=%.2f%% | "
                 "diff=%.2f ppt | category=%s",
-                cid, row["company_name"], row["year"], cmp, src, diff, category,
+                cid,
+                row["company_name"],
+                row["year"],
+                cmp,
+                src,
+                diff,
+                category,
             )
 
     # ── Bank carve-out note ──────────────────────────────────────────────────
@@ -199,7 +212,9 @@ def run_edge_case_checks(db_path: str = "db/nifty100.db") -> int:
         lg.info(
             "BANK_CARVEOUT | %s (%s) | sub_sector=%s | "
             "high_leverage_flag SUPPRESSED (structurally normal leverage for Financials)",
-            row["id"], row["company_name"], row["sub_sector"],
+            row["id"],
+            row["company_name"],
+            row["sub_sector"],
         )
 
     conn.close()

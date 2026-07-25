@@ -8,16 +8,8 @@ def save_validation_report(errors):
 
     if len(errors) == 0:
 
-        pd.DataFrame(
-            columns=[
-                "severity",
-                "table",
-                "rule",
-                "details"
-            ]
-        ).to_csv(
-            "output/validation_failures.csv",
-            index=False
+        pd.DataFrame(columns=["severity", "table", "rule", "details"]).to_csv(
+            "output/validation_failures.csv", index=False
         )
 
         print("No validation errors found.")
@@ -26,9 +18,6 @@ def save_validation_report(errors):
 
     df = pd.DataFrame(errors)
 
-    df.to_csv(
-        "output/validation_failures.csv",
-        index=False
-    )
+    df.to_csv("output/validation_failures.csv", index=False)
 
     print(f"Saved {len(df)} validation issues.")

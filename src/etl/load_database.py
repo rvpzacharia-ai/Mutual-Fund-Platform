@@ -18,7 +18,7 @@ LOAD_ORDER = [
     "market_cap",
     "documents",
     "prosandcons",
-    "stock_prices"
+    "stock_prices",
 ]
 
 
@@ -42,42 +42,22 @@ def load_database():
 
         try:
 
-            df.to_sql(
-                table,
-                conn,
-                if_exists="append",
-                index=False
-            )
+            df.to_sql(table, conn, if_exists="append", index=False)
 
-            audit.append(
-                {
-                    "table": table,
-                    "rows_loaded": len(df),
-                    "status": "SUCCESS"
-                }
-            )
+            audit.append({"table": table, "rows_loaded": len(df), "status": "SUCCESS"})
 
         except Exception as e:
 
             print(e)
 
-            audit.append(
-                {
-                    "table": table,
-                    "rows_loaded": 0,
-                    "status": str(e)
-                }
-            )
+            audit.append({"table": table, "rows_loaded": 0, "status": str(e)})
 
     conn.commit()
     conn.close()
 
     Path("output").mkdir(exist_ok=True)
 
-    pd.DataFrame(audit).to_csv(
-        "output/load_audit.csv",
-        index=False
-    )
+    pd.DataFrame(audit).to_csv("output/load_audit.csv", index=False)
 
     print("Database loading completed.")
 

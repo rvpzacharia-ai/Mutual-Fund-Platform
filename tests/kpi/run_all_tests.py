@@ -38,7 +38,9 @@ print()
 print("=" * 65)
 total = result.testsRun
 passed = total - len(result.failures) - len(result.errors)
-print(f"Total : {total}  |  Passed : {passed}  |  Failed : {len(result.failures)}  |  Errors : {len(result.errors)}")
+print(
+    f"Total : {total}  |  Passed : {passed}  |  Failed : {len(result.failures)}  |  Errors : {len(result.errors)}"
+)
 
 if result.failures or result.errors:
     print("STATUS: FAIL")

@@ -71,35 +71,48 @@ def normalize_dates(df):
     return df
 
 
-def normalize_year(value):
+def normalize_year(val):
 
-    if pd.isna(value):
+    if pd.isna(val):
         return None
-
-    text = str(value).strip()
-
-    # 2024
-    if re.fullmatch(r"\d{4}", text):
-        return int(text)
-
-    # 2024.0
+        
+    val_str = str(val).strip()
+    if not val_str or val_str.lower() in ("nan", "none", "invalid", ""):
+        return None
+        
+    # 2023/24 -> 2024
+    m = re.search(r'\d{4}/(\d{2})$', val_str)
+    if m:
+        yy = int(m.group(1))
+        return 2000 + yy if yy < 50 else 1900 + yy
+        
+    # FY24 -> 2024
+    m = re.search(r'FY(\d{2})$', val_str, re.IGNORECASE)
+    if m:
+        yy = int(m.group(1))
+        return 2000 + yy if yy < 50 else 1900 + yy
+        
+    # Mar-24, Dec-23, Mar 24, Mar 2024
+    m = re.search(r'[A-Za-z]{3}[-\s](\d{2,4})$', val_str)
+    if m:
+        y = int(m.group(1))
+        if y < 100:
+            return 2000 + y if y < 50 else 1900 + y
+        return y
+        
+    # 31-Mar-2024
+    m = re.search(r'\d{1,2}-[A-Za-z]{3}-(\d{4})$', val_str)
+    if m:
+        return int(m.group(1))
+        
+    # 2024.0 or 2024 or 24
     try:
-        return int(float(text))
-    except:
+        f = float(val_str)
+        if f.is_integer():
+            return int(f)
+    except ValueError:
         pass
-
-    # Mar-24
-    match = re.search(r"(\d{2})$", text)
-
-    if match:
-
-        yy = int(match.group(1))
-
-        if yy < 50:
-            return 2000 + yy
-        else:
-            return 1900 + yy
-
+        
     return None
 
 

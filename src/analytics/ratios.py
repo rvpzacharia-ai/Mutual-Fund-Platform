@@ -23,6 +23,7 @@ logger = logging.getLogger(__name__)
 # Helpers
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def _safe(value) -> Optional[float]:
     """Return float or None for NaN/None inputs."""
     if value is None:
@@ -37,6 +38,7 @@ def _safe(value) -> Optional[float]:
 # ──────────────────────────────────────────────────────────────────────────────
 # Profitability Ratios  (Day 08)
 # ──────────────────────────────────────────────────────────────────────────────
+
 
 def net_profit_margin(net_profit, sales) -> Optional[float]:
     """
@@ -74,7 +76,11 @@ def operating_profit_margin(
     if src is not None and abs(computed - src) > 1.0:
         logger.warning(
             "OPM mismatch | company=%s year=%s | computed=%.4f source=%.4f diff=%.4f",
-            company_id, year, computed, src, abs(computed - src),
+            company_id,
+            year,
+            computed,
+            src,
+            abs(computed - src),
         )
 
     return computed
@@ -134,6 +140,7 @@ def return_on_assets(net_profit, total_assets) -> Optional[float]:
 # Leverage Ratios  (Day 09)
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def debt_to_equity(
     borrowings,
     equity_capital,
@@ -164,7 +171,7 @@ def debt_to_equity(
         return None, False
 
     ratio = round(bor / equity_total, 4)
-    is_financial = (broad_sector.strip().lower() == "financials")
+    is_financial = broad_sector.strip().lower() == "financials"
     flag = (ratio > 5) and not is_financial
     return ratio, flag
 
@@ -216,6 +223,7 @@ def net_debt(borrowings, investments) -> Optional[float]:
 # ──────────────────────────────────────────────────────────────────────────────
 # Efficiency Ratios  (Day 09)
 # ──────────────────────────────────────────────────────────────────────────────
+
 
 def asset_turnover(sales, total_assets) -> Optional[float]:
     """

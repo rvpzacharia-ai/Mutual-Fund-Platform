@@ -66,9 +66,11 @@ def run_screener(db_path: str = DB_PATH) -> int:
     results = [dict(row) for row in rows]
 
     count = len(results)
-    print(f"\nScreener: ROE > 15% AND D/E < 1")
+    print("\nScreener: ROE > 15% AND D/E < 1")
     print(f"Matching companies: {count}")
-    print(f"Exit criteria: 15-50 companies -> {'PASS' if 15 <= count <= 50 else 'REVIEW'}")
+    print(
+        f"Exit criteria: 15-50 companies -> {'PASS' if 15 <= count <= 50 else 'REVIEW'}"
+    )
     print()
 
     print(f"{'Company':<20} {'Sector':<25} {'ROE%':>8} {'D/E':>7} {'NPM%':>8}")

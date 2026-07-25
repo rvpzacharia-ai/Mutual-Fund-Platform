@@ -49,8 +49,7 @@ def rebuild():
     # executescript() would run PRAGMA foreign_keys=ON from schema.sql and
     # override any preceding PRAGMA OFF, so strip that line before applying.
     schema_no_fk = "\n".join(
-        line for line in schema_sql.splitlines()
-        if "PRAGMA foreign_keys" not in line
+        line for line in schema_sql.splitlines() if "PRAGMA foreign_keys" not in line
     )
     conn.executescript(schema_no_fk)
     conn.commit()

@@ -61,6 +61,7 @@ logging.getLogger("src.analytics.ratios").setLevel(logging.WARNING)
 # Helpers
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def _safe(v) -> Optional[float]:
     if v is None:
         return None
@@ -126,6 +127,7 @@ def _composite_score(
 # Data loading
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def load_source_data(conn: sqlite3.Connection) -> Dict:
     """Load all required source tables into memory as dicts keyed by company_id."""
     conn.row_factory = sqlite3.Row
@@ -187,6 +189,7 @@ def load_source_data(conn: sqlite3.Connection) -> Dict:
 # Per-company computation
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def compute_company_ratios(
     company_id: str,
     broad_sector: str,
@@ -234,26 +237,35 @@ def compute_company_ratios(
         # ── Profitability ────────────────────────────────────────────────────
         npm = net_profit_margin(pl.get("net_profit"), pl.get("sales"))
         opm = operating_profit_margin(
-            pl.get("operating_profit"), pl.get("sales"),
+            pl.get("operating_profit"),
+            pl.get("sales"),
             opm_percentage=pl.get("opm_percentage"),
-            company_id=company_id, year=year,
+            company_id=company_id,
+            year=year,
         )
         roe = return_on_equity(
             pl.get("net_profit"), bs.get("equity_capital"), bs.get("reserves")
         )
         roce = return_on_capital_employed(
-            pl.get("operating_profit"), pl.get("other_income"),
-            bs.get("equity_capital"), bs.get("reserves"), bs.get("borrowings"),
+            pl.get("operating_profit"),
+            pl.get("other_income"),
+            bs.get("equity_capital"),
+            bs.get("reserves"),
+            bs.get("borrowings"),
         )
         roa = return_on_assets(pl.get("net_profit"), bs.get("total_assets"))
 
         # ── Leverage ─────────────────────────────────────────────────────────
         de_ratio, high_lev_flag = debt_to_equity(
-            bs.get("borrowings"), bs.get("equity_capital"), bs.get("reserves"),
+            bs.get("borrowings"),
+            bs.get("equity_capital"),
+            bs.get("reserves"),
             broad_sector=broad_sector,
         )
         icr_val, icr_label, icr_warn = interest_coverage(
-            pl.get("operating_profit"), pl.get("other_income"), pl.get("interest"),
+            pl.get("operating_profit"),
+            pl.get("other_income"),
+            pl.get("interest"),
         )
         nd = net_debt(bs.get("borrowings"), bs.get("investments"))
 
@@ -266,16 +278,16 @@ def compute_company_ratios(
             cfo_5yr = [
                 _safe(cf_by_year.get(pl2["year"], {}).get("operating_activity"))
                 for pl2 in pl_rows
-                if _extract_year_int(pl2["year"]) and
-                   _extract_year_int(pl2["year"]) <= yr_int and
-                   _extract_year_int(pl2["year"]) >= yr_int - 4
+                if _extract_year_int(pl2["year"])
+                and _extract_year_int(pl2["year"]) <= yr_int
+                and _extract_year_int(pl2["year"]) >= yr_int - 4
             ]
             pat_5yr = [
                 _safe(pl2.get("net_profit"))
                 for pl2 in pl_rows
-                if _extract_year_int(pl2["year"]) and
-                   _extract_year_int(pl2["year"]) <= yr_int and
-                   _extract_year_int(pl2["year"]) >= yr_int - 4
+                if _extract_year_int(pl2["year"])
+                and _extract_year_int(pl2["year"]) <= yr_int
+                and _extract_year_int(pl2["year"]) >= yr_int - 4
             ]
         else:
             cfo_5yr = []
@@ -309,7 +321,11 @@ def compute_company_ratios(
             # Book Value Per Share = (equity_capital + reserves) in cr / shares in cr
             # We store the absolute value in crores; BV per share needs face value
             # Use: bvps = (equity_cap + reserves) * 10 / equity_cap (face=10)
-            bvps = round((equity_cap + (reserves or 0)) * 10 / equity_cap, 4) if equity_cap > 0 else None
+            bvps = (
+                round((equity_cap + (reserves or 0)) * 10 / equity_cap, 4)
+                if equity_cap > 0
+                else None
+            )
 
         div_payout = _safe(pl.get("dividend_payout"))
         total_debt = _safe(bs.get("borrowings"))
@@ -370,14 +386,16 @@ def compute_company_ratios(
         ratio_rows.append(row)
 
         # ── Capital allocation row ───────────────────────────────────────────
-        cap_alloc_rows.append({
-            "company_id": company_id,
-            "year": year,
-            "cfo_sign": cf_kpis.get("cfo_sign", ""),
-            "cfi_sign": cf_kpis.get("cfi_sign", ""),
-            "cff_sign": cf_kpis.get("cff_sign", ""),
-            "pattern_label": cf_kpis.get("pattern_label", ""),
-        })
+        cap_alloc_rows.append(
+            {
+                "company_id": company_id,
+                "year": year,
+                "cfo_sign": cf_kpis.get("cfo_sign", ""),
+                "cfi_sign": cf_kpis.get("cfi_sign", ""),
+                "cff_sign": cf_kpis.get("cff_sign", ""),
+                "pattern_label": cf_kpis.get("pattern_label", ""),
+            }
+        )
 
     return ratio_rows, cap_alloc_rows
 
@@ -385,6 +403,7 @@ def compute_company_ratios(
 # ──────────────────────────────────────────────────────────────────────────────
 # DB write
 # ──────────────────────────────────────────────────────────────────────────────
+
 
 def write_ratios_to_db(conn: sqlite3.Connection, rows: List[Dict]) -> int:
     """
@@ -411,6 +430,7 @@ def write_ratios_to_db(conn: sqlite3.Connection, rows: List[Dict]) -> int:
 # Capital allocation CSV
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def write_capital_allocation_csv(rows: List[Dict]) -> None:
     """Write output/capital_allocation.csv."""
     Path("output").mkdir(exist_ok=True)
@@ -418,7 +438,14 @@ def write_capital_allocation_csv(rows: List[Dict]) -> None:
         logger.warning("No capital allocation rows to write.")
         return
 
-    fieldnames = ["company_id", "year", "cfo_sign", "cfi_sign", "cff_sign", "pattern_label"]
+    fieldnames = [
+        "company_id",
+        "year",
+        "cfo_sign",
+        "cfi_sign",
+        "cff_sign",
+        "pattern_label",
+    ]
     with open(CAPITAL_ALLOC_CSV, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
@@ -430,6 +457,7 @@ def write_capital_allocation_csv(rows: List[Dict]) -> None:
 # ──────────────────────────────────────────────────────────────────────────────
 # Main
 # ──────────────────────────────────────────────────────────────────────────────
+
 
 def run_ratio_engine(db_path: str = DB_PATH) -> None:
     """Full ratio engine run for all 92 companies."""

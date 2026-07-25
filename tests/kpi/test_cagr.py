@@ -81,7 +81,7 @@ class TestComputeCagrForSeries(unittest.TestCase):
         """Fewer than n+1 valid data points -> INSUFFICIENT flag."""
         # Only 3 years of data, requesting 5-year CAGR
         values = [1000, 1100, 1210]
-        years  = [2020, 2021, 2022]
+        years = [2020, 2021, 2022]
         val, flag = compute_cagr_for_series(values, years, n=5)
         self.assertIsNone(val)
         self.assertEqual(flag, FLAG_INSUFFICIENT)
@@ -91,7 +91,7 @@ class TestComputeCagrForSeries(unittest.TestCase):
         # Sales: 2019->1000, 2020->1100, 2021->1210, 2022->1331
         # 3-yr CAGR from 2019->2022: (1331/1000)^(1/3) - 1 = 10%
         values = [1000, 1100, 1210, 1331]
-        years  = [2019, 2020, 2021, 2022]
+        years = [2019, 2020, 2021, 2022]
         val, flag = compute_cagr_for_series(values, years, n=3)
         self.assertIsNone(flag)
         self.assertAlmostEqual(val, 10.0, delta=0.01)
@@ -101,7 +101,7 @@ class TestComputeCagrForSeries(unittest.TestCase):
         start = 1000.0
         end = round(start * math.pow(1.10, 5), 2)  # ~1610.51
         values = [start, 1100, 1210, 1331, 1464.1, end]
-        years  = [2017, 2018, 2019, 2020, 2021, 2022]
+        years = [2017, 2018, 2019, 2020, 2021, 2022]
         val, flag = compute_cagr_for_series(values, years, n=5)
         self.assertIsNone(flag)
         self.assertAlmostEqual(val, 10.0, delta=0.1)
@@ -113,7 +113,7 @@ class TestCagrWrappers(unittest.TestCase):
     def test_revenue_cagr_wrapper(self):
         """revenue_cagr() delegates correctly to compute_cagr_for_series."""
         values = [1000, 1100, 1210, 1331]
-        years  = [2019, 2020, 2021, 2022]
+        years = [2019, 2020, 2021, 2022]
         val, flag = revenue_cagr(values, years, n=3)
         self.assertIsNone(flag)
         self.assertAlmostEqual(val, 10.0, delta=0.01)
@@ -127,7 +127,7 @@ class TestCagrWrappers(unittest.TestCase):
         CAGR = (1464/1000)^(1/4) - 1
         """
         values = [1000, None, 1210, 1331, 1464]
-        years  = [2018, 2019, 2020, 2021, 2022]
+        years = [2018, 2019, 2020, 2021, 2022]
         val, flag = pat_cagr(values, years, n=3)
         expected = (math.pow(1464 / 1000, 1 / 4) - 1) * 100
         self.assertIsNone(flag)

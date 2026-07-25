@@ -27,7 +27,6 @@ from src.analytics.ratios import (
     asset_turnover,
     debt_to_equity,
     interest_coverage,
-    net_debt,
 )
 
 
@@ -41,9 +40,7 @@ class TestDebtToEquity(unittest.TestCase):
 
     def test_de_negative_equity_returns_none(self):
         """equity + reserves <= 0 -> D/E must be None."""
-        ratio, flag = debt_to_equity(
-            borrowings=500, equity_capital=100, reserves=-600
-        )
+        ratio, flag = debt_to_equity(borrowings=500, equity_capital=100, reserves=-600)
         self.assertIsNone(ratio)
         self.assertFalse(flag)
 
@@ -51,8 +48,10 @@ class TestDebtToEquity(unittest.TestCase):
         """D/E > 5 in non-Financial sector -> high_leverage_flag = True."""
         # borrowings=6000, equity+reserves=1000 -> D/E=6.0
         ratio, flag = debt_to_equity(
-            borrowings=6000, equity_capital=500, reserves=500,
-            broad_sector="Industrials"
+            borrowings=6000,
+            equity_capital=500,
+            reserves=500,
+            broad_sector="Industrials",
         )
         self.assertAlmostEqual(ratio, 6.0, places=3)
         self.assertTrue(flag)
@@ -60,8 +59,7 @@ class TestDebtToEquity(unittest.TestCase):
     def test_de_high_leverage_flag_suppressed_financials(self):
         """D/E > 5 in Financials sector -> high_leverage_flag = False (suppressed)."""
         ratio, flag = debt_to_equity(
-            borrowings=6000, equity_capital=500, reserves=500,
-            broad_sector="Financials"
+            borrowings=6000, equity_capital=500, reserves=500, broad_sector="Financials"
         )
         self.assertAlmostEqual(ratio, 6.0, places=3)
         self.assertFalse(flag)

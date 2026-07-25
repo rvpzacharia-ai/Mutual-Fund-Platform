@@ -20,7 +20,6 @@ All public functions return (value: Optional[float], flag: Optional[str]).
 import math
 from typing import Dict, List, Optional, Tuple
 
-
 # ──────────────────────────────────────────────────────────────────────────────
 # Constants
 # ──────────────────────────────────────────────────────────────────────────────
@@ -36,7 +35,10 @@ FLAG_BOTH_NEGATIVE = "BOTH_NEGATIVE"
 # Core CAGR computation
 # ──────────────────────────────────────────────────────────────────────────────
 
-def _compute_cagr(start: float, end: float, n: int) -> Tuple[Optional[float], Optional[str]]:
+
+def _compute_cagr(
+    start: float, end: float, n: int
+) -> Tuple[Optional[float], Optional[str]]:
     """
     Compute CAGR between start and end over n years.
     Returns (cagr_value, flag).
@@ -115,6 +117,7 @@ def compute_cagr_for_series(
 # Public helpers per metric
 # ──────────────────────────────────────────────────────────────────────────────
 
+
 def revenue_cagr(
     values: List[Optional[float]],
     years: List[int],
@@ -145,6 +148,7 @@ def eps_cagr(
 # ──────────────────────────────────────────────────────────────────────────────
 # Batch helper: compute all CAGR windows for one company
 # ──────────────────────────────────────────────────────────────────────────────
+
 
 def compute_all_cagrs(
     sales_series: Dict[int, Optional[float]],

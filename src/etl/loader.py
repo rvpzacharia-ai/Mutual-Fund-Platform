@@ -22,17 +22,10 @@ def load_excel(path: Path) -> pd.DataFrame:
 
     header = 1 if path.name.lower() in CORE_FILES else 0
 
-    df = pd.read_excel(
-        path,
-        header=header,
-        engine="openpyxl"
-    )
+    df = pd.read_excel(path, header=header, engine="openpyxl")
 
     # Clean column names
-    df.columns = (
-        df.columns.astype(str)
-        .str.strip()
-    )
+    df.columns = df.columns.astype(str).str.strip()
 
     # Normalize dataframe
     df = normalize_dataframe(df)
